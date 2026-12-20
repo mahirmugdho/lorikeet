@@ -53,7 +53,7 @@ CLAUDE.md        how Claude (and humans) work in this repo
 
 ## Team
 
-Ryan ([@RyanS2025](https://github.com/RyanS2025)) and Mahir ([@mahirmugdho](https://github.com/mahirmugdho)). See [CONTRIBUTING.md](CONTRIBUTING.md).
+Ryan ([@ryanbsinha](https://github.com/ryanbsinha)) and Mahir ([@mahirmugdho](https://github.com/mahirmugdho)). See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 

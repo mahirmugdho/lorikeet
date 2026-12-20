@@ -3,7 +3,7 @@ name = "lorikeet"
 version = "0.1.0"
 description = "Turns a projector, a webcam, and sticky notes into physical play surfaces for games."
 readme = "README.md"
-authors = [{ name = "RyanS2025" }, { name = "mahirmugdho" }]
+authors = [{ name = "ryanbsinha" }, { name = "mahirmugdho" }]
 requires-python = ">=3.13"
 dependencies = [
     "numpy>=2.3",

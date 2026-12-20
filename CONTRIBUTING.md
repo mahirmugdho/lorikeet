@@ -1,6 +1,6 @@
 # Contributing
 
-Lorikeet is built by Ryan (@RyanS2025) and Mahir (@mahirmugdho).
+Lorikeet is built by Ryan (@ryanbsinha) and Mahir (@mahirmugdho).
 
 ## Get set up
 
