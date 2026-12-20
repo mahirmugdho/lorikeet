@@ -1,6 +1,6 @@
 # Lorikeet
 
-Lorikeet turns a projector, a webcam, and sticky notes into physical play surfaces for games. A camera watches the projected area, computer vision finds each Post-it, and Lorikeet hands each one to games as a **piece**, which a game treats as a **rigid body** (physics puzzles) or a **selection** (tower defense, strategy). Ryan (@RyanS2025) and Mahir (@mahirmugdho) are building it, with Claude.
+Lorikeet turns a projector, a webcam, and sticky notes into physical play surfaces for games. A camera watches the projected area, computer vision finds each Post-it, and Lorikeet hands each one to games as a **piece**, which a game treats as a **rigid body** (physics puzzles) or a **selection** (tower defense, strategy). Ryan (@ryanbsinha) and Mahir (@mahirmugdho) are building it, with Claude.
 
 ## Start here
 
